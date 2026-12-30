@@ -16,13 +16,11 @@ Then open `http://localhost:8765/morrow.html`.
 
 ## Share it with friends
 
-1. Create a GitHub repository. For GitHub Free, make it public.
-2. Upload `morrow.html`, `manifest.webmanifest`, `morrow-icon.svg`, and `sw.js` to the repository's top level.
-3. In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, then select `main` and the root folder.
-4. Once GitHub Pages publishes, send friends `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/morrow.html`.
-5. On a phone, open the link in the browser and use its **Add to Home Screen** or **Install app** option.
+This GitHub repository is private. A friend can get repository access if you invite their GitHub account from **Settings → Collaborators**. That lets them see the app source, but does not create a public app link.
 
-The hosted code does not include an API key. Each friend who wants AI must connect their own Gemini key. Never paste a shared key into the HTML or publish it in the repository.
+To share a copy without granting repository access, send `morrow-share-bundle.zip`. They can open `morrow.html` locally, or run the local server command above. Their plans and trackers stay in their own browser. Each friend who wants AI must connect their own Gemini key. Never paste a shared key into the HTML or publish it in the repository.
+
+GitHub Pages would publish a hosted app and can make it publicly reachable. Keep it off unless you decide you want that public link.
 
 ## Data and reminders
 
